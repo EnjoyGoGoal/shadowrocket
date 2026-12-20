@@ -1,0 +1,7 @@
+# Leak test sites: force proxy so tests show node exit IP
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,ipleak.net
+DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,whatismyipaddress.com
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ifconfig.me
