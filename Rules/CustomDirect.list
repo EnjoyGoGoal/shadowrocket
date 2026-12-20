@@ -1,0 +1,6 @@
+# Custom direct domains: banks and domestic sites
+DOMAIN-SUFFIX,ccb.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,psbc.com
+DOMAIN,www.baidu.com
+DOMAIN,www.163.com
